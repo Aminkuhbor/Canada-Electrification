@@ -1,2 +1,2 @@
 # Canada-Electrification
-Research on Canada's electrification, electricity trade, and state level optimum electricity generation portfolio 
+Research on Canada’s electrification, interprovincial electricity trade, and optimal provincial electricity generation portfolios.
